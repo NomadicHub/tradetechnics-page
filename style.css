@@ -99,6 +99,8 @@ h1, h2, h3 { font-weight: 700; line-height: 1.2; margin: 0; }
 
 .gallery-orange { background: var(--orange); padding: 60px 4% 80px; }
 .gallery-orange .gallery { max-width: 1200px; margin: 0 auto; }
+.btn-on-orange { color: var(--white); border-color: var(--white); }
+.btn-on-orange:hover { background: var(--white); color: var(--orange); }
 
 /* Lightbox */
 .lightbox {

@@ -14,8 +14,9 @@ if (toggle && nav) {
 document.querySelectorAll('[data-load-more]').forEach((btn) => {
   btn.addEventListener('click', () => {
     const gallery = document.getElementById(btn.dataset.loadMore);
-    gallery.querySelectorAll('.hidden').forEach((el) => el.classList.remove('hidden'));
-    btn.parentElement.remove();
+    const next = [...gallery.querySelectorAll('.hidden')].slice(0, 10);
+    next.forEach((el) => el.classList.remove('hidden'));
+    if (!gallery.querySelector('.hidden')) btn.parentElement.remove();
   });
 });
 
